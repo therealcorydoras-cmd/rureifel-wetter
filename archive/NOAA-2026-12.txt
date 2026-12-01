@@ -1,0 +1,47 @@
+                   MONTHLY CLIMATOLOGICAL SUMMARY for Dec 2026
+
+
+NAME: Strass,NRW,Deutschland
+ELEV: 261 meters    LAT: 50-44.32 N    LONG: 006-25.87 O
+
+
+                   TEMPERATURE (°C), RAIN (mm), WIND SPEED (km/h)
+
+                                         HEAT   COOL         AVG
+      MEAN                               DEG    DEG          WIND                   DOM
+DAY   TEMP   HIGH   TIME    LOW   TIME   DAYS   DAYS   RAIN  SPEED   HIGH   TIME    DIR
+---------------------------------------------------------------------------------------
+ 01    4.3    5.1  00:00    2.3  00:51   14.0    0.0    0.0    8.8   27.7  02:13    221
+ 02
+ 03
+ 04
+ 05
+ 06
+ 07
+ 08
+ 09
+ 10
+ 11
+ 12
+ 13
+ 14
+ 15
+ 16
+ 17
+ 18
+ 19
+ 20
+ 21
+ 22
+ 23
+ 24
+ 25
+ 26
+ 27
+ 28
+ 29
+ 30
+ 31
+---------------------------------------------------------------------------------------
+       4.3    5.1     01    2.3     01   14.0    0.0    0.0    8.8   27.7     01    221
+
