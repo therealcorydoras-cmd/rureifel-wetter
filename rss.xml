@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<rss version="2.0" 
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" >
+
+
+
+  <channel>
+    <title>Weather Conditions : WeeWX station</title>
+    <link></link>
+    <description>Current conditions, and daily, monthly, and yearly summaries</description>
+    <language>"en"</language>
+    <pubDate>Tue, 01 Dec 2026 18:40:00 CET</pubDate>
+
+    <lastBuildDate>Tue, 01 Dec 2026 18:40:00 CET</lastBuildDate>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <generator>weewx 5.6.0</generator>
+    <ttl>5.0 minutes</ttl>
+
+    <item>
+      <title>Weather Conditions at 01/12/26 18:40:00</title>
+      <link></link>
+      <description>
+        Outside Temperature: 35.4&#176;F;
+        Inside Temperature: 70.3&#176;F;
+        Barometer: 30.297 inHg;
+        Wind: 6 mph from 193&#176;;
+        Rain: 0.00 in;
+        Rain Rate: 0.00 in/h;
+        Wind Chill: 30.5&#176;F;
+        Heat Index: 35.4&#176;F;
+        Dew Point: 29.9&#176;F;
+        Outside Humidity: 80%;
+        Inside Humidity: 43%;
+      </description>
+      <pubDate>Tue, 01 Dec 2026 18:40:00 CET</pubDate>
+      <geo:lat>0.0</geo:lat>
+      <geo:long>0.0</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Time: 01/12/26 18:40:00<br/>
+        Outside Temperature: 35.4&#176;F<br/>
+        Inside Temperature: 70.3&#176;F<br/>
+        Barometer: 30.297 inHg<br/>
+        Wind: 6 mph from 193&#176;;
+        Rain: 0.00 in<br/>
+        Rain Rate: 0.00 in/h<br/>
+        Wind Chill: 30.5&#176;F<br/>
+        Heat Index: 35.4&#176;F<br/>
+        Dew Point: 29.9&#176;F<br/>
+        Outside Humidity: 80%<br/>
+        Inside Humidity: 43%<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Daily summary as of 01/12/26 18:40:00</title>
+      <link></link>
+      <description>
+        Min Outside Temperature: 35.1&#176;F at 03:42:34;
+        Max Outside Temperature: 49.3&#176;F at 13:35:07;
+        Min Inside Temperature: 69.1&#176;F at 16:10:02;
+        Max Inside Temperature: 71.6&#176;F at 01:18:58;
+        Min Barometer: 30.239 inHg at 14:48:42;
+        Max Barometer: 30.349 inHg at 00:11:44;
+        Max Wind: 23 mph from 266&#176; at 05:42:43;
+        Rain: 0.00 in;
+        Max Rain Rate: 0.00 in/h;
+        Min Wind Chill: 29.0&#176;F at 18:39:59;
+        Max Wind Chill: 49.3&#176;F at 13:35:07;
+        Min Heat Index: 35.1&#176;F at 03:42:34;
+        Max Heat Index: 46.6&#176;F at 13:35:07;
+        Min Dew Point: 29.9&#176;F at 18:38:18;
+        Max Dew Point: 36.7&#176;F at 00:01:18;
+        Min Outside Humidity: 54% at 13:12:57;
+        Max Outside Humidity: 91% at 00:52:43;
+        Min Inside Humidity: 41% at 12:20:52;
+        Max Inside Humidity: 44% at 03:08:57;
+      </description>
+      <pubDate>Tue, 01 Dec 2026 18:40:00 CET</pubDate>
+      <geo:lat>0.0</geo:lat>
+      <geo:long>0.0</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Daily summary as of 01 Dec 2026<br/>
+        Min Outside Temperature: 35.1&#176;F at 03:42:34<br/>
+        Max Outside Temperature: 49.3&#176;F at 13:35:07<br/>
+        Min Inside Temperature: 69.1&#176;F at 16:10:02<br/>
+        Max Inside Temperature: 71.6&#176;F at 01:18:58<br/>
+        Min Barometer: 30.239 inHg at 14:48:42<br/>
+        Max Barometer: 30.349 inHg at 00:11:44<br/>
+        Max Wind: 23 mph from 266&#176; at 05:42:43<br/>
+        Rain: 0.00 in<br/>
+        Max Rain Rate: 0.00 in/h<br/>
+        Min Wind Chill: 29.0&#176;F at 18:39:59<br/>
+        Max Wind Chill: 49.3&#176;F at 13:35:07<br/>
+        Min Heat Index: 35.1&#176;F at 03:42:34<br/>
+        Max Heat Index: 46.6&#176;F at 13:35:07<br/>
+        Min Dew Point: 29.9&#176;F at 18:38:18<br/>
+        Max Dew Point: 36.7&#176;F at 00:01:18<br/>
+        Min Outside Humidity: 54% at 13:12:57<br/>
+        Max Outside Humidity: 91% at 00:52:43<br/>
+        Min Inside Humidity: 41% at 12:20:52<br/>
+        Max Inside Humidity: 44% at 03:08:57<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Monthly summary as of 01/12/26 18:40:00</title>
+      <link></link>
+      <description>
+        Min Outside Temperature: 35.1&#176;F at 01/12/26 03:42:34;
+        Max Outside Temperature: 49.3&#176;F at 01/12/26 13:35:07;
+        Min Inside Temperature: 69.1&#176;F at 01/12/26 16:10:02;
+        Max Inside Temperature: 71.6&#176;F at 01/12/26 01:18:58;
+        Min Barometer: 30.239 inHg at 01/12/26 14:48:42;
+        Max Barometer: 30.349 inHg at 01/12/26 00:11:44;
+        Max Wind: 23 mph from 266&#176; at 01/12/26 05:42:43;
+        Rain: 0.00 in;
+        Max Rain Rate: 0.00 in/h;
+        Min Wind Chill: 29.0&#176;F at 01/12/26 18:39:59;
+        Max Wind Chill: 49.3&#176;F at 01/12/26 13:35:07;
+        Min Heat Index: 35.1&#176;F at 01/12/26 03:42:34;
+        Max Heat Index: 46.6&#176;F at 01/12/26 13:35:07;
+        Min Dew Point: 29.9&#176;F at 01/12/26 18:38:18;
+        Max Dew Point: 36.7&#176;F at 01/12/26 00:01:18;
+        Min Outside Humidity: 54% at 01/12/26 13:12:57;
+        Max Outside Humidity: 91% at 01/12/26 00:52:43;
+        Min Inside Humidity: 41% at 01/12/26 12:20:52;
+        Max Inside Humidity: 44% at 01/12/26 03:08:57;
+      </description>
+      <pubDate>Tue, 01 Dec 2026 18:40:00 CET</pubDate>
+      <geo:lat>0.0</geo:lat>
+      <geo:long>0.0</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Monthly summary as of 01 Dec 2026<br/>
+        Min Outside Temperature: 35.1&#176;F at 01/12/26 03:42:34<br/>
+        Max Outside Temperature: 49.3&#176;F at 01/12/26 13:35:07<br/>
+        Min Inside Temperature: 69.1&#176;F at 01/12/26 16:10:02<br/>
+        Max Inside Temperature: 71.6&#176;F at 01/12/26 01:18:58<br/>
+        Min Barometer: 30.239 inHg at 01/12/26 14:48:42<br/>
+        Max Barometer: 30.349 inHg at 01/12/26 00:11:44<br/>
+        Max Wind: 23 mph from 266&#176; at 01/12/26 05:42:43<br/>
+        Rain: 0.00 in<br/>
+        Max Rain Rate: 0.00 in/h<br/>
+        Min Wind Chill: 29.0&#176;F at 01/12/26 18:39:59<br/>
+        Max Wind Chill: 49.3&#176;F at 01/12/26 13:35:07<br/>
+        Min Heat Index: 35.1&#176;F at 01/12/26 03:42:34<br/>
+        Max Heat Index: 46.6&#176;F at 01/12/26 13:35:07<br/>
+        Min Dew Point: 29.9&#176;F at 01/12/26 18:38:18<br/>
+        Max Dew Point: 36.7&#176;F at 01/12/26 00:01:18<br/>
+        Min Outside Humidity: 54% at 01/12/26 13:12:57<br/>
+        Max Outside Humidity: 91% at 01/12/26 00:52:43<br/>
+        Min Inside Humidity: 41% at 01/12/26 12:20:52<br/>
+        Max Inside Humidity: 44% at 01/12/26 03:08:57<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Yearly summary as of 01/12/26 18:40:00</title>
+      <link></link>
+      <description>
+        Min Outside Temperature: 15.8&#176;F at 11/01/26 05:01:07;
+        Max Outside Temperature: 101.7&#176;F at 26/06/26 16:59:47;
+        Min Inside Temperature: 65.3&#176;F at 08/08/26 06:38:21;
+        Max Inside Temperature: 85.5&#176;F at 26/06/26 22:37:41;
+        Min Barometer: 28.715 inHg at 12/02/26 05:47:02;
+        Max Barometer: 30.486 inHg at 02/10/26 11:22:55;
+        Max Wind: 41 mph from 230&#176; at 25/10/26 02:02:28;
+        Rain: 27.43 in;
+        Max Rain Rate: 2.17 in/h;
+        Min Wind Chill: 8.7&#176;F at 05/01/26 08:32:59;
+        Max Wind Chill: 101.7&#176;F at 26/06/26 16:59:47;
+        Min Heat Index: 15.8&#176;F at 11/01/26 05:01:07;
+        Max Heat Index: 111.3&#176;F at 27/06/26 14:37:59;
+        Min Dew Point: 14.4&#176;F at 11/01/26 05:01:07;
+        Max Dew Point: 74.8&#176;F at 27/06/26 17:47:21;
+        Min Outside Humidity: 19% at 13/08/26 15:23:14;
+        Max Outside Humidity: 99% at 18/01/26 08:52:57;
+        Min Inside Humidity: 28% at 30/04/26 21:14:12;
+        Max Inside Humidity: 67% at 23/06/26 10:01:28;
+      </description>
+      <pubDate>Tue, 01 Dec 2026 18:40:00 CET</pubDate>
+      <geo:lat>0.0</geo:lat>
+      <geo:long>0.0</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Yearly summary as of 01 Jan 2026<br/>
+        Min Outside Temperature: 15.8&#176;F at 11/01/26 05:01:07<br/>
+        Max Outside Temperature: 101.7&#176;F at 26/06/26 16:59:47<br/>
+        Min Inside Temperature: 65.3&#176;F at 08/08/26 06:38:21<br/>
+        Max Inside Temperature: 85.5&#176;F at 26/06/26 22:37:41<br/>
+        Min Barometer: 28.715 inHg at 12/02/26 05:47:02<br/>
+        Max Barometer: 30.486 inHg at 02/10/26 11:22:55<br/>
+        Max Wind: 41 mph from 230&#176; at 25/10/26 02:02:28<br/>
+        Rain: 27.43 in<br/>
+        Max Rain Rate: 2.17 in/h<br/>
+        Min Wind Chill: 8.7&#176;F at 05/01/26 08:32:59<br/>
+        Max Wind Chill: 101.7&#176;F at 26/06/26 16:59:47<br/>
+        Min Heat Index: 15.8&#176;F at 11/01/26 05:01:07<br/>
+        Max Heat Index: 111.3&#176;F at 27/06/26 14:37:59<br/>
+        Min Dew Point: 14.4&#176;F at 11/01/26 05:01:07<br/>
+        Max Dew Point: 74.8&#176;F at 27/06/26 17:47:21<br/>
+        Min Outside Humidity: 19% at 13/08/26 15:23:14<br/>
+        Max Outside Humidity: 99% at 18/01/26 08:52:57<br/>
+        Min Inside Humidity: 28% at 30/04/26 21:14:12<br/>
+        Max Inside Humidity: 67% at 23/06/26 10:01:28<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+  </channel>
+</rss>
