@@ -1,0 +1,47 @@
+                   MONTHLY CLIMATOLOGICAL SUMMARY for Jan 2027
+
+
+NAME: Strass,NRW,Deutschland
+ELEV: 261 meters    LAT: 50-44.32 N    LONG: 006-25.87 O
+
+
+                   TEMPERATURE (°C), RAIN (mm), WIND SPEED (km/h)
+
+                                         HEAT   COOL         AVG
+      MEAN                               DEG    DEG          WIND                   DOM
+DAY   TEMP   HIGH   TIME    LOW   TIME   DAYS   DAYS   RAIN  SPEED   HIGH   TIME    DIR
+---------------------------------------------------------------------------------------
+ 01    3.7    4.2  00:18    3.2  03:04   14.6    0.0    0.8   12.4   40.3  00:52    283
+ 02
+ 03
+ 04
+ 05
+ 06
+ 07
+ 08
+ 09
+ 10
+ 11
+ 12
+ 13
+ 14
+ 15
+ 16
+ 17
+ 18
+ 19
+ 20
+ 21
+ 22
+ 23
+ 24
+ 25
+ 26
+ 27
+ 28
+ 29
+ 30
+ 31
+---------------------------------------------------------------------------------------
+       3.7    4.2     01    3.2     01   14.6    0.0    0.8   12.4   40.3     01    283
+
